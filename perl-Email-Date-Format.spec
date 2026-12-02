@@ -3,10 +3,10 @@
 Summary:	Produce RFC 2822 date strings
 Name:		perl-%{modname}
 Version:	1.008
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Email-Date-Format
 Source0:	http://www.cpan.org/modules/by-module/Email/%{modname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
